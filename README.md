@@ -78,4 +78,9 @@ We evaluate using the following metrics:
 
 > NOTE: Metrics will vary based on your dataset.
 
+## 📦 Releases
+
+- **[v1.0.0 - Initial Release](https://github.com/pranavm107/codeAlpha_credit_scoring_model/releases/tag/v1.0.0)**  
+  Includes full data processing, EDA, model training (Logistic, Decision Tree, Random Forest), and evaluation visuals.
+
 ---
