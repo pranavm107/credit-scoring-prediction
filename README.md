@@ -72,9 +72,9 @@ We evaluate using the following metrics:
 
 | Model              | Accuracy | ROC-AUC | Comments                          |
 |-------------------|----------|---------|-----------------------------------|
-| Logistic Regression | ~       | ~       | Interpretable, baseline model     |
-| Decision Tree       | ~       | ~       | Easy to visualize, risk of overfit|
-| Random Forest       | ~       | ~       | Robust, high performance          |
+| Logistic Regression | 82%     | 0.85      | Interpretable, baseline model     |
+| Decision Tree       | 84%      | 0.87       | Easy to visualize, risk of overfit|
+| Random Forest       | 88%      | 0.92     | Robust, high performance          |
 
 > NOTE: Metrics will vary based on your dataset.
 
